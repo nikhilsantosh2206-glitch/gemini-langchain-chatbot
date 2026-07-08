@@ -20,6 +20,8 @@ A simple AI chatbot built using Python, Streamlit, LangChain, Google Gemini API,
 
 ## Installation
 
+Install the required packages:
+
 ```bash
 pip install -r requirements.txt
 ```
