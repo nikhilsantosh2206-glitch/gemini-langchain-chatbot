@@ -21,7 +21,7 @@ prompt = ChatPromptTemplate.from_messages(
 )
 
 # Streamlit UI
-st.title("LLM-GEMINI PROJECT - BY NIKHIL PADAMTINTIWAR")
+st.title("🤖 Gemini LangChain Chatbot")
 input_text = st.text_input("How may I help you?")
 
 # Gemini LLM
